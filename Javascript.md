@@ -1,6 +1,6 @@
 ## Articles:
-* <https://medium.com/@madasamy/15-javascript-concepts-that-every-nodejs-programmer-must-to-know-6894f5157cb7>
-* <https://javascript.info/>
+* [Javascript Concepts that every nodejs programmer must to know](https://medium.com/@madasamy/15-javascript-concepts-that-every-nodejs-programmer-must-to-know-6894f5157cb7)
+* [Great Javascript Overview](https://javascript.info/)
 * [Difference between module exports and exports in the commonjs module system](https://stackoverflow.com/questions/16383795/difference-between-module-exports-and-exports-in-the-commonjs-module-system)
 * <>
 
