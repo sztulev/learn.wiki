@@ -26,11 +26,9 @@ variable = 'hey'
 ```
 const undefined = 1(() => {
   'use strict'
-  undefined = 1
+  undefined = 1; // TypeError: Cannot assign to read only property
 })()
 ```
-=> TypeError: Cannot assign to read only property
-
 The same applies to Infinity, NaN, eval, arguments and more.
 
 ### Writing a read-only property of an object raises error
@@ -39,9 +37,8 @@ The same applies to Infinity, NaN, eval, arguments and more.
 'use strict'
 const car = {}
 Object.defineProperty(car, 'color', { value: 'blue', writable: false })
-car.color = 'test';
+car.color = 'test'; //TypeError: Cannot assigne to read only property
 ```
-=>TypeError: Cannot assigne to read only property
 
 #### And the same for getters
 ```
