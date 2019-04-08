@@ -1,4 +1,4 @@
-## Enabling String mode
+## Enabling Strict mode
 
 ### Globally
 ```
