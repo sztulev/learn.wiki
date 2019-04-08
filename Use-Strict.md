@@ -37,7 +37,7 @@ The same applies to Infinity, NaN, eval, arguments and more.
 'use strict'
 const car = {}
 Object.defineProperty(car, 'color', { value: 'blue', writable: false })
-car.color = 'test'; //TypeError: Cannot assigne to read only property
+car.color = 'test'; //TypeError: Cannot assign to read only property
 ```
 
 #### And the same for getters
