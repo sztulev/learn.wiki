@@ -15,3 +15,4 @@
 
 ## My Notes
 * <https://github.com/sztulev/learn/wiki/Javascript-Array-Helpers>
+* <https://github.com/sztulev/learn/wiki/Use-Strict>
