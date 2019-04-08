@@ -1,5 +1,6 @@
 ## Tutorials
 * [The Modern Javascript Tutorial](https://javascript.info/)
+* [The Complete Javascript Handbook](https://medium.freecodecamp.org/the-complete-javascript-handbook-f26b2c71719c)
 
 ## Articles:
 * [Javascript Concepts that every nodejs programmer must to know](https://medium.com/@madasamy/15-javascript-concepts-that-every-nodejs-programmer-must-to-know-6894f5157cb7)
