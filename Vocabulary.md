@@ -1,1 +1,3 @@
+|   |   |
+|---|---|
 |feasibility|megvalósíthatóság|
